@@ -1,4 +1,4 @@
-COOLING NECKLACE — PRODUCT01 에셋 목록
+COOLING NECKLACE — PRODUCT02 에셋 목록
 
 구조
   PRODUCT01/index.html  제품 페이지 (상위 링크: ../index.html = TEAM 01, ../../index.html = 전체 프로젝트)
